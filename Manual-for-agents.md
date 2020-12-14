@@ -1,8 +1,8 @@
 # ONE CALL APP Ticketboard
 ## Manual for Agents
-1. Go to https://plabesk.com/onecall-server/ticketboard/
-1. Click on Sign in link on top-right.
-1. Sign in as agent.
-1. Login with your provided credentials.
-1. You will be able to see tickets assigned to you.
-1. Clicking on ticket subject, you can view all the details of that ticket. Communicate about that ticket. View tasks for that ticket on ‘Tasks’ tab.
+1. Go to [https://plabesk.com/onecall-server/ticketboard/](https://plabesk.com/onecall-server/ticketboard/)
+1. Click on Sign in link on top-right. ![](https://firebasestorage.googleapis.com/v0/b/one-call-59851.appspot.com/o/images%2F1607946621718.png?alt=media&token=d59b3edd-f220-4f9f-848e-e6a2c9f54871)
+1. Sign in as agent. ![](https://firebasestorage.googleapis.com/v0/b/one-call-59851.appspot.com/o/images%2F1607946627273.png?alt=media&token=17765968-5152-4584-857d-82d520ff3eda)
+1. Login with your provided credentials. ![](https://firebasestorage.googleapis.com/v0/b/one-call-59851.appspot.com/o/images%2F1607946625622.png?alt=media&token=d7aaa982-db54-40dc-8715-cc6a69721b64)
+1. You will be able to see tickets assigned to you. ![](https://firebasestorage.googleapis.com/v0/b/one-call-59851.appspot.com/o/images%2F1607946624584.png?alt=media&token=06cd3198-b601-41f0-9549-59587c2da150)
+1. Clicking on ticket subject, you can view all the details of that ticket. Communicate about that ticket. View tasks for that ticket on ‘Tasks’ tab. ![](https://firebasestorage.googleapis.com/v0/b/one-call-59851.appspot.com/o/images%2F1607946628183.png?alt=media&token=ed108547-493b-4abc-ac58-c7120a75b023) ![](https://firebasestorage.googleapis.com/v0/b/one-call-59851.appspot.com/o/images%2F1607946624864.png?alt=media&token=d9e6c26a-5465-4ccd-957c-d25aa2a970ba)
